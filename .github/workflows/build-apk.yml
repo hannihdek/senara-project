@@ -15,6 +15,7 @@ jobs:
       - run: npm install
       - run: npm install -D typescript
       - run: rm -rf android
+      - run: npx cap init SENARA id.senara.app --web-dir=.
       - run: npx cap add android
       - run: npx cap sync android
       - run: npm run build
