@@ -1,0 +1,6 @@
+{
+  "appId": "id.senara.app",
+  "appName": "SENARA",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
