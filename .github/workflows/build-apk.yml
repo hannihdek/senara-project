@@ -13,7 +13,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install
-      - run: npm install -D typescript
+      - run: npm run build
       - run: rm -rf android
       - run: rm -f capacitor.config.ts capacitor.config.js
       - run: |
@@ -21,13 +21,11 @@ jobs:
           {
             "appId": "id.senara.app",
             "appName": "SENARA",
-            "webDir": "."
+            "webDir": "dist"
           }
           EOF
           cat capacitor.config.json
       - run: npx cap add android
-      - run: npx cap sync android
-      - run: npm run build
       - run: npx cap sync android
       - name: Build APK
         working-directory: android
