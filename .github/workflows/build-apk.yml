@@ -19,7 +19,7 @@ jobs:
           java-version: 17
       - run: npm install
       - run: rm -rf android
-      - run: npx cap add android
+      - run: npx cap add android --app-id id.senara.app --app-name SENARA
       - run: npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
