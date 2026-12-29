@@ -18,6 +18,7 @@ jobs:
           distribution: temurin
           java-version: 17
       - run: npm install
+      - run: npx cap add android || true
       - run: npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
